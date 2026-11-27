@@ -55,4 +55,3 @@ if __name__ == "__main__":
     ).round(2)
     print("반별 점수 통계:")
     print(반별_통계)
-    
